@@ -47,17 +47,8 @@ Ensure you have **npm** and **mvn** installed on your machine.
     ```bash
    mvn javafx:run
    ```
-   
-5. **Run the Application:**
-    - Start the frontend:
-      ```bash
-      npm start
-      ```
-    - Start the backend:
-      ```bash
-      mvn spring-boot:run
-      ```
-6. **Access the Application:**
+
+5. **Access the Application:**
    - Once the application starts, the login window will appear automatically on your desktop.
    - Make sure your messenger-server is up and running in Docker so the client can establish a connection via WebSockets and REST API.
    - You can log in using your existing credentials or sign up directly through the application interface to start chatting!
