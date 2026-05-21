@@ -24,6 +24,12 @@
     -fx-background-color: #232e3c;
 }
 
+.menu-item-hbox:pressed {
+    -fx-background-color: transparent;
+}
+
+
+
 .show-side-menu-button:pressed {
     -fx-background-color: #232e3c;
     -fx-cursor: hand;

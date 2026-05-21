@@ -163,7 +163,7 @@
                   </HBox>
                   <VBox alignment="BOTTOM_LEFT" VBox.vgrow="ALWAYS">
                      <children>
-                        <HBox alignment="CENTER_LEFT" prefHeight="45.0" styleClass="menu-item-hbox" stylesheets="@../css/sideMenu.css">
+                        <HBox alignment="CENTER_LEFT" onMouseClicked="#logout" prefHeight="45.0" styleClass="menu-item-hbox" stylesheets="@../css/sideMenu.css">
                            <children>
                               <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
                                  <image>
