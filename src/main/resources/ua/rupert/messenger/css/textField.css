@@ -1,0 +1,19 @@
+.text-field {
+    -fx-background-color: #242f3d;
+    -fx-border-color: #615f64;
+    -fx-border-radius: 7;
+    -fx-background-radius: 7;
+
+    -fx-text-fill: #fff;
+    -fx-font-size: 14;
+}
+
+.text-field:hover {
+    -fx-border-color: #a4a3a8;
+}
+
+.text-field:focused {
+    -fx-border-color: #9dc7f1;
+    -fx-border-width: 2;
+}
+

@@ -1,0 +1,11 @@
+.button {
+    -fx-background-color: #2b3849;
+}
+
+.button:hover {
+    -fx-background-color: #3a4c63;
+}
+
+.closeButton:hover {
+    -fx-background-color: #e92539;
+}

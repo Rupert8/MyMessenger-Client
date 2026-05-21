@@ -1,0 +1,49 @@
+.hbox {
+   -fx-background-color: #17212b;
+    -fx-border-color: #17212b ;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+}
+
+.button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 13;
+    -fx-font-weight: bold;
+}
+
+.leftButton {
+    -fx-background-color: transparent;
+}
+
+.profile-label {
+    -fx-text-fill: #489ff3;
+    -fx-font-size: 14;
+}
+
+.photo-button {
+    -fx-background-color: #308cf2;
+    -fx-background-radius: 20;
+}
+
+.photo-button:hover {
+    -fx-background-color: #2f6393;
+}
+
+.leftButton:hover {
+    -fx-cursor: hand;
+}
+
+.leftButton:pressed {
+    -fx-background-color: #232e3c;
+    -fx-background-radius: 100;
+}
+
+.profile-button:pressed {
+    -fx-cursor: hand;
+}
+
+.stack-pane:hover {
+    -fx-background-color: #232e3c;
+    -fx-cursor: hand;
+}

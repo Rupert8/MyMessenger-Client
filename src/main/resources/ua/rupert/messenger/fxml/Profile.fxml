@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="350.0" minWidth="400.0" pickOnBounds="false" styleClass="hbox" stylesheets="@../css/profile.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ua.rupert.messenger.controller.ProfileFXController">
+   <children>
+      <StackPane>
+         <VBox.margin>
+            <Insets top="10.0" />
+         </VBox.margin>
+         <children>
+            <HBox alignment="TOP_RIGHT" pickOnBounds="false">
+               <children>
+                  <Button maxHeight="30.0" maxWidth="30.0" mnemonicParsing="false" styleClass="leftButton" stylesheets="@../css/profile.css">
+                     <graphic>
+                        <ImageView fitHeight="20.0" fitWidth="20.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../icons/close_window.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                     <HBox.margin>
+                        <Insets />
+                     </HBox.margin>
+                  </Button>
+               </children>
+            </HBox>
+            <HBox pickOnBounds="false">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#closeWindow" styleClass="leftButton" stylesheets="@../css/profile.css">
+                     <graphic>
+                        <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../icons/left.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+               </children>
+            </HBox>
+         </children>
+      </StackPane>
+      <VBox alignment="CENTER" style="-fx-background-radius: 20;">
+         <children>
+            <StackPane>
+               <children>
+                  <ImageView fx:id="userImage" fitHeight="100.0" fitWidth="100.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../icons/basic-user-icon.png" />
+                     </image>
+                  </ImageView>
+                  <Button mnemonicParsing="false" onAction="#chooseImage" styleClass="photo-button" stylesheets="@../css/profile.css">
+                     <StackPane.margin>
+                        <Insets left="75.0" top="70.0" />
+                     </StackPane.margin>
+                     <graphic>
+                        <ImageView fitHeight="20.0" fitWidth="20.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../icons/camera.png" />
+                           </image>
+                        </ImageView>
+                     </graphic>
+                  </Button>
+               </children>
+            </StackPane>
+            <Label fx:id="userMainFullName" text="Name" textFill="WHITE">
+               <VBox.margin>
+                  <Insets top="5.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="16.0" />
+               </font>
+            </Label>
+            <Label text="status" textFill="#489ff3">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+      <StackPane styleClass="stack-pane" stylesheets="@../css/profile.css">
+         <VBox.margin>
+            <Insets top="20.0" />
+         </VBox.margin>
+         <children>
+            <HBox alignment="CENTER_RIGHT">
+               <children>
+                  <Label fx:id="userName" styleClass="profile-label" stylesheets="@../css/profile.css" text="Username">
+                     <HBox.margin>
+                        <Insets right="25.0" />
+                     </HBox.margin>
+                  </Label>
+               </children>
+            </HBox>
+            <HBox alignment="CENTER_LEFT" prefHeight="45.0">
+               <children>
+                  <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../icons/at-sign.png" />
+                     </image>
+                  </ImageView>
+                  <Button maxHeight="300.0" maxWidth="400.0" mnemonicParsing="false" pickOnBounds="false" text="Username" textAlignment="CENTER" HBox.hgrow="ALWAYS">
+                     <padding>
+                        <Insets right="255.0" />
+                     </padding>
+                  </Button>
+               </children>
+               <padding>
+                  <Insets left="20.0" />
+               </padding>
+            </HBox>
+         </children>
+      </StackPane>
+      <StackPane styleClass="stack-pane">
+         <children>
+            <HBox alignment="CENTER_RIGHT">
+               <children>
+                  <Label fx:id="userRealName" styleClass="profile-label" stylesheets="@../css/profile.css" text="Username">
+                     <HBox.margin>
+                        <Insets right="25.0" />
+                     </HBox.margin>
+                  </Label>
+               </children>
+            </HBox>
+            <HBox alignment="CENTER_LEFT" onMouseClicked="#showChangeName" prefHeight="45.0">
+               <children>
+                  <ImageView fitHeight="25.0" fitWidth="25.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../icons/profile.png" />
+                     </image>
+                  </ImageView>
+                  <Button maxHeight="300.0" maxWidth="400.0" mnemonicParsing="false" onAction="#showChangeName" styleClass="profile-button" text="Name" textAlignment="CENTER" HBox.hgrow="ALWAYS">
+                     <padding>
+                        <Insets right="275.0" />
+                     </padding>
+                  </Button>
+               </children>
+               <padding>
+                  <Insets left="20.0" />
+               </padding>
+            </HBox>
+         </children>
+      </StackPane>
+   </children>
+</VBox>

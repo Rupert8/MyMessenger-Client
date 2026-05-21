@@ -1,0 +1,30 @@
+.label {
+    -fx-text-fill: white;
+    -fx-font-size: 14;
+    -fx-font-weight: bold;
+}
+
+.button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 13;
+    -fx-font-weight: bold;
+}
+
+.button:hover {
+    -fx-background-color: #232e3c
+}
+
+.menu-item-hbox {
+    -fx-background-color: transparent; /* Або колір фону меню */
+    -fx-cursor: hand; /* Щоб курсор ставав ручкою */
+}
+
+.menu-item-hbox:hover {
+    -fx-background-color: #232e3c;
+}
+
+.show-side-menu-button:pressed {
+    -fx-background-color: #232e3c;
+    -fx-cursor: hand;
+}

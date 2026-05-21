@@ -1,0 +1,43 @@
+/* Прибираємо рамки навколо самого списку */
+.list-view {
+    -fx-background-color: #17212b;
+
+    -fx-border-color: transparent;
+}
+
+/* Стиль кожної окремої клітинки (рядка) */
+.list-cell {
+    -fx-background-color: #17212b;
+    -fx-padding: 0 0 0 0    ;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+}
+
+.list-cell .label {
+    -fx-text-fill: white;
+}
+
+/* Колір при наведенні мишкою */
+.list-cell:filled:hover {
+    -fx-background-color: #202b36;
+}
+
+/* Колір виділеного чату (як у Telegram) */
+.list-cell:selected {
+    -fx-background-color: #2b5278;
+}
+
+/* Колір тексту в середині виділеної клітинки */
+.list-cell:selected .label {
+    -fx-text-fill: white;
+}
+
+/* Колір тексту статусу (останнього повідомлення) у виділеній клітинці */
+.list-cell:selected .last-message-label {
+    -fx-text-fill: #e1f1ff;
+}
+
+/* Прибираємо "фокусну" рамку, яка з'являється при кліку */
+.list-view:focused .list-cell:focused {
+    -fx-background-insets: 0;
+}

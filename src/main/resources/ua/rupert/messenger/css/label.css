@@ -1,0 +1,9 @@
+.label {
+    -fx-font-size: 16;
+    -fx-font-weight: bold;
+    -fx-text-fill: #9dc7f1;
+}
+
+.label:hover{
+    -fx-underline: true;
+}

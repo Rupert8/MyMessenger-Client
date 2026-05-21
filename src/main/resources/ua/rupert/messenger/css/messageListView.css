@@ -1,0 +1,44 @@
+/* Прибираємо стандартне виділення комірок */
+.list-view {
+    -fx-background-color: #0e1621;
+
+    -fx-border-color: transparent;
+}
+
+.list-cell {
+    -fx-background-color: transparent;
+    -fx-selection-bar: transparent;
+    -fx-padding: 2 10 2 10;
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: transparent;
+}
+
+/* Налаштування тексту повідомлення */
+.chat-bubble {
+    -fx-wrap-text: true;
+    -fx-max-width: 350; /* Обмежуємо ширину повідомлення */
+}
+
+/* Робимо скролбар більш сучасним */
+.list-view .scroll-bar:vertical {
+    -fx-background-color: transparent;
+}
+
+/* Робимо саму комірку прозорою */
+.list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-padding: 10px;
+}
+
+/* Прибираємо підсвічування при наведенні та виборі */
+.list-cell:hover, .list-cell:filled:selected {
+    -fx-background-color: transparent;
+}
+
+/* Обов'язково прибираємо фон у скін-об'єктів (внутрішні елементи JavaFX) */
+.list-cell .label {
+    -fx-text-fill: white;
+}
