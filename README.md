@@ -66,3 +66,9 @@ Create a new account:
 
 Profile:
 ![image Screenshot](src/main/resources/ua/rupert/messenger/images/Profile.png)
+
+# MyMessenger-Client
+
+![Status](https://img.shields.io/badge/Status-In_Progress-orange?style=for-the-badge&logo=github)
+
+> ⚠️ **Note:** This project is currently under active development and testing. Some features may be unstable, and bugs may occur in the code.
